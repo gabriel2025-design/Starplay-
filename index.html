@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#080611"><title>STAR PLAY | TV, filmes e séries</title>
+<style>
+:root{--bg:#080611;--panel:#171027;--purple:#963cff;--pink:#df36d2;--muted:#c9bdd7}*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:white;font-family:Arial,sans-serif}a{color:inherit;text-decoration:none}.wrap{width:min(1120px,92%);margin:auto}
+header{position:sticky;top:0;z-index:5;background:#090612ed;border-bottom:1px solid #39224d;backdrop-filter:blur(12px)}.nav{height:72px;display:flex;align-items:center;justify-content:space-between}.logo{font-size:26px;font-weight:900;letter-spacing:2px}.logo b{color:#c06cff}.logo small{display:block;text-align:center;font-size:9px;letter-spacing:4px;color:#c8b9d8}.links{display:flex;gap:22px;font-size:13px;color:#e4d9ed}.contact{padding:12px 18px;border-radius:30px;background:linear-gradient(90deg,#7924db,#d12bd0);font-weight:bold;font-size:13px}
+.hero{min-height:560px;display:flex;align-items:center;background:linear-gradient(90deg,#080611 0%,#080611ee 37%,#08061177 75%),url('https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=1800&q=85') center/cover;position:relative}.hero:after{content:"";position:absolute;bottom:0;left:0;right:0;height:110px;background:linear-gradient(transparent,var(--bg))}.hero .wrap{position:relative;z-index:1}.copy{max-width:630px;padding:75px 0 100px}.tag{color:#d5a4ff;font-size:11px;font-weight:900;letter-spacing:2px;border:1px solid #7139a4;background:#28133b;padding:9px 14px;border-radius:30px;display:inline-block}.hero h1{font-size:clamp(42px,7vw,72px);line-height:.98;margin:22px 0 16px}.hero h1 span{color:#cf75ff}.hero p{color:#e1d8e9;font-size:17px;line-height:1.65}.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}.btn{display:inline-block;padding:15px 20px;border-radius:9px;font-size:13px;font-weight:900;border:1px solid #9e55e8;cursor:pointer}.mainbtn{background:linear-gradient(90deg,#8528e9,#d52bc9);border:0;box-shadow:0 8px 25px #9e27df55}.outline{background:#170f24}
+.trust{margin-top:-32px;position:relative;z-index:2;display:grid;grid-template-columns:repeat(4,1fr);gap:12px;background:#160e22;border:1px solid #4c2a68;border-radius:15px;padding:20px}.trust div{font-size:13px;font-weight:bold;color:#eee}.trust b{color:#d28aff;font-size:20px;margin-right:9px}
+section{padding:70px 0}.head{text-align:center;margin-bottom:30px}.eyebrow{font-size:11px;letter-spacing:2px;color:#ca85ff;font-weight:bold}.head h2{font-size:clamp(28px,4vw,40px);margin:10px 0}.head p{color:var(--muted);line-height:1.6;max-width:620px;margin:auto}
+.cats{display:grid;grid-template-columns:repeat(4,1fr);gap:15px}.cat{height:210px;position:relative;overflow:hidden;border-radius:14px;border:1px solid #663a87;background:#1b1127}.cat img{width:100%;height:100%;object-fit:cover;display:block;transition:.4s}.cat:hover img{transform:scale(1.06)}.cat:after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,#05030beF,transparent 75%)}.cat span{position:absolute;z-index:1;bottom:17px;left:17px;font-weight:900;font-size:20px}
+.plans{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}.plan{background:linear-gradient(145deg,#241434,#100b19);border:1px solid #583572;border-radius:15px;padding:24px 17px;text-align:center;position:relative}.plan.best{border-color:#d44be8;box-shadow:0 0 25px #b42cda44}.ribbon{position:absolute;top:-12px;left:50%;transform:translateX(-50%);white-space:nowrap;border-radius:20px;padding:6px 13px;background:linear-gradient(90deg,#8528e9,#d52bc9);font-size:10px;font-weight:bold}.plan h3{font-size:14px;color:#e6d5f4}.price{font-size:34px;font-weight:900;color:white}.price small{font-size:14px;color:#d5c2e6}.duration{font-size:12px;color:#bcaecb;margin:7px 0 17px}.plan .btn{width:100%;padding:13px 5px;font-size:11px}
+.order{display:grid;grid-template-columns:1fr 1.1fr;gap:30px;padding:32px;border:1px solid #74449a;border-radius:18px;background:radial-gradient(circle at 90% 5%,#4b1b6c,transparent 40%),#171023}.order h2{font-size:34px;margin:12px 0}.order p{color:#cbbdd8;line-height:1.6}.order ul{padding:0;list-style:none;color:#e7ddef;font-size:13px;line-height:2}.order li:before{content:"✓";color:#d28aff;margin-right:10px}form{display:grid;gap:12px}.field label{display:block;font-size:12px;font-weight:bold;margin-bottom:7px}.field input,.field select{width:100%;padding:14px;border-radius:8px;border:1px solid #65427f;background:#0b0712;color:white;font-size:14px}.submit{width:100%;border:0}
+.faq{max-width:800px;margin:auto}.faq details{background:#171021;border:1px solid #39244b;border-radius:10px;padding:17px;margin:10px 0}.faq summary{font-weight:bold;cursor:pointer}.faq p{color:#c9bdd7;line-height:1.6}.closing{text-align:center;background:linear-gradient(100deg,#32104f,#8525a8);border-radius:18px;padding:34px}.closing h2{font-size:32px;margin:0 0 10px}.closing p{color:#f0def9}.closing a{display:inline-block;background:white;color:#321047;padding:14px 22px;border-radius:9px;font-weight:900}footer{text-align:center;color:#9f91ad;font-size:12px;line-height:1.8;padding:30px;border-top:1px solid #2a1b38}
+@media(max-width:800px){.links{display:none}.trust{grid-template-columns:repeat(2,1fr)}.cats,.plans{grid-template-columns:repeat(2,1fr)}.order{grid-template-columns:1fr}.hero{background-position:60% center}}
+@media(max-width:500px){.nav{height:65px}.contact{font-size:11px;padding:10px}.hero{min-height:520px}.hero p{font-size:15px}.actions .btn{width:100%;text-align:center}.cats{gap:10px}.cat{height:160px}.cat span{font-size:16px;left:12px;bottom:12px}.plans{gap:9px}.plan{padding:20px 10px}.price{font-size:29px}.order{padding:22px}.closing h2{font-size:26px}}
+
+/* Efeitos visuais suaves */
+@keyframes glowPulse {
+  0%,100% { box-shadow: 0 0 14px rgba(166,65,255,.22), 0 0 28px rgba(224,54,210,.08); }
+  50% { box-shadow: 0 0 25px rgba(166,65,255,.48), 0 0 48px rgba(224,54,210,.2); }
+}
+@keyframes floatUp {
+  0%,100% { transform: translateY(0); }
+  50% { transform: translateY(-8px); }
+}
+@keyframes shine {
+  0% { background-position: -200% center; }
+  100% { background-position: 200% center; }
+}
+@keyframes fadeUp {
+  from { opacity:0; transform:translateY(22px); }
+  to { opacity:1; transform:translateY(0); }
+}
+.hero .tag { animation: glowPulse 3.2s ease-in-out infinite; }
+.hero h1 { animation: fadeUp .8s ease both; }
+.hero p { animation: fadeUp 1s .12s ease both; }
+.hero .actions { animation: fadeUp 1.1s .2s ease both; }
+.mainbtn, .mainbtn:visited { background-size:200% auto; animation: shine 5s linear infinite; }
+.contact { animation: glowPulse 3.5s ease-in-out infinite; }
+.plan.best { animation: glowPulse 3.4s ease-in-out infinite; }
+.trust { box-shadow: 0 15px 42px rgba(0,0,0,.35); }
+.cat { transition: transform .3s ease, border-color .3s ease, box-shadow .3s ease; }
+.cat:hover { transform: translateY(-7px); border-color:#d27aff; box-shadow:0 14px 32px rgba(164,55,255,.25); }
+.plan { transition: transform .28s ease, box-shadow .28s ease, border-color .28s ease; }
+.plan:hover { transform:translateY(-6px); border-color:#c66aff; box-shadow:0 14px 32px rgba(164,55,255,.2); }
+.plan.best:hover { transform:translateY(-10px); }
+.btn { transition:transform .2s ease, filter .2s ease, box-shadow .2s ease; }
+.btn:hover { filter:brightness(1.13); box-shadow:0 8px 24px rgba(173,55,255,.28); }
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration:.01ms !important; animation-iteration-count:1 !important; scroll-behavior:auto !important; transition-duration:.01ms !important; }
+}
+
+
+.reveal-ready .head, .reveal-ready .cats, .reveal-ready .plans, .reveal-ready .order, .reveal-ready .faq, .reveal-ready .closing { opacity:0; transform:translateY(18px); transition:opacity .7s ease, transform .7s ease; }
+.reveal-ready .is-visible { opacity:1; transform:translateY(0); }
+
+</style></head><body>
+<header><div class="wrap nav"><a class="logo" href="#">STAR <b>PLAY</b><small>TV • FILMES • SÉRIES</small></a><nav class="links"><a href="#categorias">Categorias</a><a href="#planos">Planos</a><a href="#pedido">Teste grátis</a><a href="#duvidas">Dúvidas</a></nav><a class="contact" href="https://wa.me/5511947615091">FALE CONOSCO ↗</a></div></header>
+<main><div class="hero"><div class="wrap"><div class="copy"><div class="tag">✦ ENTRETENIMENTO EM UM SÓ LUGAR</div><h1>Seu próximo momento favorito é <span>aqui.</span></h1><p>TV ao vivo, filmes e séries em uma experiência prática. Escolha seu plano e fale com nossa equipe para conferir a disponibilidade no seu aparelho.</p><div class="actions"><a class="btn mainbtn" href="#pedido">▶ QUERO MEU TESTE GRÁTIS</a><a class="btn outline" href="#planos">CONHECER OS PLANOS</a></div></div></div></div>
+<div class="wrap trust"><div><b>✓</b> Atendimento direto</div><div><b>◈</b> Valores transparentes</div><div><b>▣</b> Ajuda com seu aparelho</div><div><b>♡</b> Suporte para dúvidas</div></div>
+<section id="categorias"><div class="wrap"><div class="head"><div class="eyebrow">DESCUBRA</div><h2>O que você quer assistir hoje?</h2><p>Conheça nossas categorias e consulte o atendimento para saber o que está disponível.</p></div><div class="cats">
+<a class="cat" href="#pedido"><img src="https://images.unsplash.com/photo-1522869635100-9f4c5e86aa37?auto=format&fit=crop&w=700&q=85" alt="Programação de televisão"><span>TV AO VIVO</span></a>
+<a class="cat" href="#pedido"><img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=700&q=85" alt="Sala de cinema"><span>FILMES</span></a>
+<a class="cat" href="#pedido"><img src="https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?auto=format&fit=crop&w=700&q=85" alt="Tela de cinema"><span>SÉRIES</span></a>
+<a class="cat" href="#pedido"><img src="https://images.unsplash.com/photo-1511895426328-dc8714191300?auto=format&fit=crop&w=700&q=85" alt="Família reunida"><span>FAMÍLIA</span></a>
+</div></div></section>
+<section id="planos"><div class="wrap"><div class="head"><div class="eyebrow">ESCOLHA O SEU</div><h2>Planos simples e acessíveis</h2><p>Confira os períodos e confirme com nossa equipe as condições e o conteúdo incluído antes de contratar.</p></div><div class="plans">
+<div class="plan"><h3>PLANO 30 DIAS</h3><div class="price">R$ 30<small>,00</small></div><div class="duration">30 dias de acesso</div><a class="btn outline" href="#pedido" data-plan="Plano 30 dias — R$ 30,00">ESCOLHER PLANO</a></div>
+<div class="plan"><h3>PLANO 60 DIAS</h3><div class="price">R$ 50<small>,00</small></div><div class="duration">60 dias de acesso</div><a class="btn outline" href="#pedido" data-plan="Plano 60 dias — R$ 50,00">ESCOLHER PLANO</a></div>
+<div class="plan best"><div class="ribbon">MAIS ESCOLHIDO</div><h3>PLANO 90 DIAS</h3><div class="price">R$ 80<small>,00</small></div><div class="duration">90 dias de acesso</div><a class="btn mainbtn" href="#pedido" data-plan="Plano 90 dias — R$ 80,00">ESCOLHER PLANO</a></div>
+<div class="plan"><h3>PLANO 365 DIAS</h3><div class="price">R$ 180<small>,00</small></div><div class="duration">365 dias de acesso</div><a class="btn outline" href="#pedido" data-plan="Plano 365 dias — R$ 180,00">ESCOLHER PLANO</a></div>
+</div></div></section>
+<section id="pedido"><div class="wrap"><div class="order"><div><div class="eyebrow">VAMOS COMEÇAR?</div><h2>Peça seu teste grátis.</h2><p>Preencha seus dados. O WhatsApp abrirá com sua solicitação para nossa equipe confirmar os detalhes com você.</p><ul><li>Informe seu nome</li><li>Escolha o dispositivo</li><li>Selecione teste ou plano</li><li>Confirme tudo com o atendimento</li></ul></div>
+<form id="orderForm"><div class="field"><label for="name">SEU NOME</label><input id="name" placeholder="Digite seu nome" required maxlength="60"></div><div class="field"><label for="device">QUAL APARELHO VAI USAR?</label><select id="device" required><option value="">Selecione</option><option>Celular</option><option>TV Smart</option><option>TV Box</option><option>PS5</option><option>Computador / Notebook</option><option>Tablet</option><option>Outro</option></select></div><div class="field"><label for="plan">O QUE VOCÊ DESEJA?</label><select id="plan" required><option value="">Selecione</option><option>Teste grátis</option><option>Plano 30 dias — R$ 30,00</option><option>Plano 60 dias — R$ 50,00</option><option>Plano 90 dias — R$ 80,00</option><option>Plano 365 dias — R$ 180,00</option></select></div><button class="btn mainbtn submit" type="submit">CONTINUAR PELO WHATSAPP ↗</button><small style="color:#bbaec8;text-align:center">Você poderá revisar a mensagem antes de enviar.</small></form></div></div></section>
+<section id="duvidas"><div class="wrap"><div class="head"><div class="eyebrow">TRANSPARÊNCIA</div><h2>Dúvidas frequentes</h2><p>Escolha com tranquilidade. Se precisar, nossa equipe pode explicar os detalhes.</p></div><div class="faq"><details><summary>Como solicito meu teste grátis?</summary><p>Preencha o formulário e selecione “Teste grátis”. Nossa equipe conversa com você pelo WhatsApp e informa as condições e a disponibilidade.</p></details><details><summary>Quais aparelhos são compatíveis?</summary><p>A compatibilidade depende do modelo e do aplicativo necessário. Informe seu aparelho para confirmarmos antes da contratação.</p></details><details><summary>Como sei quais canais e conteúdos estão incluídos?</summary><p>Peça ao atendimento a lista atualizada e as condições do plano antes de realizar qualquer pagamento.</p></details></div></div></section>
+<section><div class="wrap"><div class="closing"><h2>Ficou com alguma dúvida?</h2><p>Converse com a equipe STAR PLAY antes de escolher.</p><a href="https://wa.me/5511947615091?text=Ol%C3%A1%21%20Quero%20conhecer%20a%20Star%20Play.">CHAMAR NO WHATSAPP ↗</a></div></div></section></main>
+<footer><b style="color:white;font-size:18px">STAR <span style="color:#c06cff">PLAY</span></b><br>TV • FILMES • SÉRIES<br>Consulte disponibilidade, compatibilidade, condições e conteúdo incluído antes da contratação.<br>Marcas de terceiros pertencem aos seus respectivos titulares. A STAR PLAY não declara parceria oficial com essas marcas.</footer>
+<script>
+document.querySelectorAll('[data-plan]').forEach(a=>a.addEventListener('click',()=>{document.getElementById('plan').value=a.dataset.plan}));
+document.getElementById('orderForm').addEventListener('submit',e=>{e.preventDefault();const n=document.getElementById('name').value.trim(),d=document.getElementById('device').value,p=document.getElementById('plan').value;if(!n||!d||!p)return;const msg=`Olá! Vim pelo site da STAR PLAY.\nNome: ${n}\nAparelho: ${d}\nInteresse: ${p}\nPode me passar mais informações, por favor?`;window.open('https://wa.me/5511947615091?text='+encodeURIComponent(msg),'_blank')});
+
+// Entrada suave dos blocos conforme a pessoa rola a página.
+document.documentElement.classList.add('reveal-ready');
+const revealItems = document.querySelectorAll('.head, .cats, .plans, .order, .faq, .closing');
+if ('IntersectionObserver' in window) {
+  const revealObserver = new IntersectionObserver(entries => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('is-visible');
+        revealObserver.unobserve(entry.target);
+      }
+    });
+  }, { threshold: 0.12 });
+  revealItems.forEach(item => revealObserver.observe(item));
+} else {
+  revealItems.forEach(item => item.classList.add('is-visible'));
+}
+
+</script></body></html>
